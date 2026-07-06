@@ -1,4 +1,4 @@
-package nl.thomas.org1;
+package nl.fhir.server;
 
 import ca.uhn.fhir.context.FhirContext;
 import ca.uhn.fhir.jpa.provider.dstu3.JpaSystemProviderDstu3;

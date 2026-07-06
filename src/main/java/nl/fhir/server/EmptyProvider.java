@@ -1,4 +1,4 @@
-package nl.thomas.org1;
+package nl.fhir.server;
 
 import ca.uhn.fhir.rest.annotation.Metadata;
 import ca.uhn.fhir.rest.api.MethodOutcome;

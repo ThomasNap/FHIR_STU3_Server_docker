@@ -1,4 +1,4 @@
-package nl.thomas.org1;
+package nl.fhir.server;
 
 import ca.uhn.fhir.jpa.config.BaseJavaConfigDstu3;
 import ca.uhn.fhir.jpa.dao.DaoConfig;
@@ -29,7 +29,7 @@ public class FhirServerConfigDstu3 extends BaseJavaConfigDstu3 {
         // Haal database naam uit environment variable
         String dbName = System.getenv("FHIR_DB_NAME");
         if (dbName == null || dbName.isEmpty()) {
-            dbName = "fhir_org1"; // fallback zodat de server altijd start
+            dbName = "fhir_server"; // fallback zodat de server altijd start
         }
 
         ds.setUrl("jdbc:postgresql://postgres:5432/" + dbName);

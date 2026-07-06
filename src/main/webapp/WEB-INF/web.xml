@@ -16,7 +16,7 @@
 
     <context-param>
         <param-name>contextConfigLocation</param-name>
-        <param-value>nl.thomas.org1.FhirServerConfigDstu3</param-value>
+        <param-value>nl.fhir.server.FhirServerConfigDstu3</param-value>
     </context-param>
 
 </web-app>
